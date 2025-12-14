@@ -1,6 +1,7 @@
 # Horse Racing Simulation – Frontend Assessment
 
 
+
 ## Short Description
 A deterministic horse racing simulation built as a frontend assessment.
 The project focuses on clean separation between **UI, state orchestration and domain logic**, with reproducible race results driven by a seeded random engine.
@@ -8,6 +9,15 @@ The project focuses on clean separation between **UI, state orchestration and do
 ## Kısa Tanım
 Frontend assessment amacıyla geliştirilmiş, deterministik bir at yarışı simülasyonudur.
 Proje; **UI, state yönetimi ve domain mantığının** net ayrımına odaklanır ve seed tabanlı rastgelelik sayesinde tekrar üretilebilir yarış sonuçları sağlar.
+
+
+## Preview
+
+### Race Running
+![Race Running](screenshots/race-running.png)
+
+### Results
+![Results Panel](screenshots/results-panel.png)
 
 
 ## Tech Stack
